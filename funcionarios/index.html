@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Funcionários - Base de Conhecimento Fictícia</title>
+  <style>
+    body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;margin:0;padding:24px;background:#f7f9fb;color:#0b1222}
+    header{max-width:1100px;margin:0 auto 24px}
+    h1{margin:0 0 8px;font-size:24px}
+    p{margin:0 0 16px;color:#344054}
+    .container{max-width:1100px;margin:0 auto;background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,18,34,0.06)}
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+    th{background:#f1f5f9;position:sticky;top:0}
+    input[type=search]{width:100%;padding:10px;margin-bottom:12px;border:1px solid #e2e8f0;border-radius:8px}
+    .meta{font-size:13px;color:#667085}
+    @media (max-width:800px){table,thead,tbody,tr,th,td{display:block}th{display:none}td{border:none;padding:8px 0}td::before{content:attr(data-label);display:block;font-weight:600;margin-bottom:6px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Base de Conhecimento — Funcionários Fictícios</h1>
+    <p>Site de teste com 20 funcionários fictícios. Público e estático — ideal para GitHub Pages e para ser usado como fonte de conhecimento para agentes.</p>
+  </header>
+
+  <main class="container">
+    <label for="search">Pesquisar (nome, cidade, cargo, transporte...)</label>
+    <input id="search" type="search" placeholder="Ex.: Ana Beatriz, metrô, Diretor de Operações" />
+
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Idade</th>
+          <th>Formação</th>
+          <th>Cargo</th>
+          <th>Tempo na empresa</th>
+          <th>Cidade / Bairro</th>
+          <th>Família</th>
+          <th>Hobbies</th>
+          <th>Transporte</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Nome">Ana Beatriz Nogueira</td>
+          <td data-label="Idade">29</td>
+          <td data-label="Formação">Administração (Bacharel)</td>
+          <td data-label="Cargo">Analista de Marketing Júnior</td>
+          <td data-label="Tempo">1 ano e 8 meses</td>
+          <td data-label="Cidade">São Paulo — Vila Mariana</td>
+          <td data-label="Família">Mora com o namorado</td>
+          <td data-label="Hobbies">Yoga, leitura, fotografia</td>
+          <td data-label="Transporte">Metrô + caminhada</td>
+        </tr>
+
+        <tr>
+          <td>Carlos Eduardo Barros</td>
+          <td>41</td>
+          <td>Engenharia da Computação (Bacharel)</td>
+          <td>Coordenador de Infraestrutura</td>
+          <td>7 anos</td>
+          <td>São Bernardo do Campo — Baeta Neves</td>
+          <td>Casado, 2 filhos (8 e 11 anos)</td>
+          <td>Games retro, ciclismo</td>
+          <td>Carro próprio</td>
+        </tr>
+
+        <tr>
+          <td>Júlia Fernandes Ribeiro</td>
+          <td>33</td>
+          <td>Psicologia (Bacharel)</td>
+          <td>Analista de RH Pleno</td>
+          <td>4 anos</td>
+          <td>Santo André — Campestre</td>
+          <td>Solteira, mora com uma amiga</td>
+          <td>Dança contemporânea, culinária</td>
+          <td>Ônibus</td>
+        </tr>
+
+        <tr>
+          <td>Thiago Martins Oliveira</td>
+          <td>26</td>
+          <td>Ciência da Computação (Bacharel)</td>
+          <td>Desenvolvedor Full Stack</td>
+          <td>2 anos</td>
+          <td>São Paulo — Tatuapé</td>
+          <td>Mora com os pais</td>
+          <td>Programação competitiva, xadrez</td>
+          <td>Metrô</td>
+        </tr>
+
+        <tr>
+          <td>Renata Souza Cavalcante</td>
+          <td>38</td>
+          <td>Letras (Licenciatura) + Pós em Comunicação</td>
+          <td>Especialista em Comunicação Interna</td>
+          <td>6 anos</td>
+          <td>Osasco — Centro</td>
+          <td>Casada</td>
+          <td>Pintura, artesanato</td>
+          <td>Carro + trem</td>
+        </tr>
+
+        <tr>
+          <td>Marcos Vinícius Prado</td>
+          <td>45</td>
+          <td>Técnico em Redes + Certificações Cisco</td>
+          <td>Analista de Redes Sênior</td>
+          <td>10 anos</td>
+          <td>Guarulhos — Pimentas</td>
+          <td>Casado, 1 filho universitário</td>
+          <td>Pesca esportiva</td>
+          <td>Carro próprio</td>
+        </tr>
+
+        <tr>
+          <td>Sofia Almeida Costa</td>
+          <td>24</td>
+          <td>Design Gráfico (Tecnólogo)</td>
+          <td>UX/UI Designer Júnior</td>
+          <td>1 ano</td>
+          <td>São Paulo — Mooca</td>
+          <td>Mora com os pais e um irmão</td>
+          <td>Desenho digital, cosplay</td>
+          <td>Bicicleta elétrica</td>
+        </tr>
+
+        <tr>
+          <td>Felipe Rocha Antunes</td>
+          <td>31</td>
+          <td>Sistemas de Informação (Bacharel)</td>
+          <td>Product Owner</td>
+          <td>3 anos</td>
+          <td>São Paulo — Brooklin</td>
+          <td>Namorando</td>
+          <td>Tocar teclado, trilhas</td>
+          <td>Carro próprio</td>
+        </tr>
+
+        <tr>
+          <td>Camila Morais Teixeira</td>
+          <td>37</td>
+          <td>Administração (Bacharel) + MBA em Gestão de Projetos</td>
+          <td>Gerente de Projetos</td>
+          <td>8 anos</td>
+          <td>São Paulo — Perdizes</td>
+          <td>Casada, sem filhos</td>
+          <td>Corrida, podcasts</td>
+          <td>Metrô</td>
+        </tr>
+
+        <tr>
+          <td>Henrique Pires da Mata</td>
+          <td>27</td>
+          <td>Logística (Tecnólogo)</td>
+          <td>Assistente de Almoxarifado</td>
+          <td>2 anos</td>
+          <td>Diadema — Eldorado</td>
+          <td>Mora com a mãe</td>
+          <td>Futebol, miniaturas</td>
+          <td>Ônibus</td>
+        </tr>
+
+        <tr>
+          <td>Larissa Carvalho Mendes</td>
+          <td>30</td>
+          <td>Contabilidade (Bacharel)</td>
+          <td>Analista Financeira</td>
+          <td>5 anos</td>
+          <td>São Paulo — Santana</td>
+          <td>Mora com o marido</td>
+          <td>Jardinagem, filmes clássicos</td>
+          <td>Carro + metrô</td>
+        </tr>
+
+        <tr>
+          <td>João Pedro Saldanha</td>
+          <td>34</td>
+          <td>Direito (Bacharel)</td>
+          <td>Analista Jurídico</td>
+          <td>4 anos</td>
+          <td>São Caetano — Barcelona</td>
+          <td>Solteiro</td>
+          <td>Judô, astronomia</td>
+          <td>Carro</td>
+        </tr>
+
+        <tr>
+          <td>Paula Cristina Duarte</td>
+          <td>28</td>
+          <td>Publicidade e Propaganda</td>
+          <td>Social Media</td>
+          <td>2 anos</td>
+          <td>São Paulo — Pinheiros</td>
+          <td>Mora com a irmã</td>
+          <td>Viagens curtas, fotografia</td>
+          <td>Metrô</td>
+        </tr>
+
+        <tr>
+          <td>Rodrigo Alves Simões</td>
+          <td>39</td>
+          <td>Engenharia de Produção</td>
+          <td>Supervisor de Operações</td>
+          <td>9 anos</td>
+          <td>Mauá — Vila Magini</td>
+          <td>Casado, 1 filha (4 anos)</td>
+          <td>Churrasco, filmes de ação</td>
+          <td>Carro</td>
+        </tr>
+
+        <tr>
+          <td>Gabriela Santos Lima</td>
+          <td>22</td>
+          <td>Técnica em Administração</td>
+          <td>Estagiária de Compras</td>
+          <td>8 meses</td>
+          <td>São Paulo — Jabaquara</td>
+          <td>Mora com os pais</td>
+          <td>K-pop, dança</td>
+          <td>Ônibus + metrô</td>
+        </tr>
+
+        <tr>
+          <td>Vinícius Nascimento Lopes</td>
+          <td>32</td>
+          <td>Economia</td>
+          <td>Analista de Planejamento</td>
+          <td>4 anos</td>
+          <td>Barueri — Alphaville</td>
+          <td>Namorando</td>
+          <td>Investimentos, tênis</td>
+          <td>Moto</td>
+        </tr>
+
+        <tr>
+          <td>Helena Navarro Pinto</td>
+          <td>44</td>
+          <td>Biblioteconomia</td>
+          <td>Assistente Administrativa</td>
+          <td>12 anos</td>
+          <td>São Paulo — Liberdade</td>
+          <td>Divorciada, 1 filho adulto</td>
+          <td>Crochê, leitura histórica</td>
+          <td>Metrô</td>
+        </tr>
+
+        <tr>
+          <td>Diego Ramos Farias</td>
+          <td>27</td>
+          <td>Técnico em Eletrônica</td>
+          <td>Técnico de Suporte</td>
+          <td>3 anos</td>
+          <td>São Paulo — Capão Redondo</td>
+          <td>Mora com a avó</td>
+          <td>Skate, música indie</td>
+          <td>Moto</td>
+        </tr>
+
+        <tr>
+          <td>Mirella Torres Guimarães</td>
+          <td>36</td>
+          <td>Nutrição (Bacharel)</td>
+          <td>Analista de Bem-Estar Corporativo</td>
+          <td>5 anos</td>
+          <td>São Paulo — Vila Leopoldina</td>
+          <td>Casada, 1 filho</td>
+          <td>Receitas saudáveis, pilates</td>
+          <td>Carro</td>
+        </tr>
+
+        <tr>
+          <td>Rafael Costa Menezes</td>
+          <td>50</td>
+          <td>Administração + MBA Executivo</td>
+          <td>Diretor de Operações</td>
+          <td>15 anos</td>
+          <td>São Paulo — Alto de Pinheiros</td>
+          <td>Casado, 3 filhos adolescentes</td>
+          <td>Vinho, golfe</td>
+          <td>Carro executivo da empresa</td>
+        </tr>
+
+      </tbody>
+    </table>
+
+    <p class="meta">Observação: este site é estático e público — ideal para servir como fonte de conhecimento para agentes que aceitam sites públicos como fonte.</p>
+  </main>
+
+  <script>
+    const input = document.getElementById('search');
+    const rows = Array.from(document.querySelectorAll('#table tbody tr'));
+    input.addEventListener('input', ()=>{
+      const q = input.value.trim().toLowerCase();
+      rows.forEach(row=>{
+        const text = row.textContent.toLowerCase();
+        row.style.display = text.includes(q)?'table-row':'none';
+      });
+    });
+  </script>
+</body>
+</html>
+
